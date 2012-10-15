@@ -1,7 +1,10 @@
-#针对某个具体模块#
-<hr/>
-#初始化#
-> veil MODULE_NAME init
+##针对某个具体模块##
 
-#重置#
-> veil MODULE_NAME reset
+###初始化###
+	veil MODULE_NAME init
+
+###重置###
+	veil MODULE_NAME reset
+
+###其他###
+	veil MODULE_NAME
