@@ -1,3 +1,3 @@
-[日志查看](./log-view)
+[日志查看](wiki/log-view)
 
-[使用方法](./veil-usage)
+[使用方法](wiki/veil-usage)
