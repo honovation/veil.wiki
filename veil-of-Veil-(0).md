@@ -80,3 +80,5 @@ supervisor_resource.__name__
 下面说下init_component部分：
 
    * scan_component:递归地把这个component的依赖列出来，更新component_dependencies，更新component_map
+
+...To Be Continue...
