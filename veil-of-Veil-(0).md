@@ -80,5 +80,9 @@ supervisor_resource.__name__
 下面说下init_component部分：
 
    * scan_component:递归地把这个component的依赖列出来，更新component_dependencies，更新component_map
+   * import这个component和子component的依赖
+   * 如果component里面有init方法，执行
+
+文章写作顺序有点乱，这部分加载其实是在执行veil.server.supervisor.up之前进行的。
 
 ...To Be Continue...
