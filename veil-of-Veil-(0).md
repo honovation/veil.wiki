@@ -45,7 +45,7 @@ source $VEIL_HOME/env/bin/activate
 fi
 ```
 
-执行`veil up`的时候还会再一次把VEIL_HOME以及VEIL_FRAMEWORK_HOME中的pyc文件再删除一次。其实执行`veil up`会被转去执行`veil server supervisor up $@`，这条命令又一次来到了veil中，switch中的shift会一个个把参数去掉，那么这条命令实际又被转去switch匹配server，没有匹配到，默认是`python -m veil "$@"`， `python -m`是执行一个module， 那么在src中找到veil这个module所在的地方，在src目录下的veil就是这个module（有__init__.py文件），此时python会去找module下的__main__.py开始执行，这个文件中就一个方法，execute_script,参数是传入参数列表中从第二个开始到最后。veil脚本最终传入的参数是“server supervisor up”, __main__.py拿到的参数列表是：`['/home/dejavu/Projects/veil/src/veil/__main__.py', 'server', 'supervisor', 'up']`， 所以从第二个开始用。
+执行`veil up`的时候还会再一次把VEIL_HOME以及VEIL_FRAMEWORK_HOME中的pyc文件再删除一次。其实执行`veil up`会被转去执行`veil server supervisor up $@`，这条命令又一次来到了veil中，switch中的shift会一个个把参数去掉，那么这条命令实际又被转去switch匹配server，没有匹配到，默认是`python -m veil "$@"`， `python -m`是执行一个module， 那么在src中找到veil这个module所在的地方，在src目录下的veil就是这个module（有`__init__.py`文件），此时python会去找module下的__main__.py开始执行，这个文件中就一个方法，execute_script,参数是传入参数列表中从第二个开始到最后。veil脚本最终传入的参数是“server supervisor up”, `__main__.py`拿到的参数列表是：`['/home/dejavu/Projects/veil/src/veil/__main__.py', 'server', 'supervisor', 'up']`， 所以从第二个开始用。
 
 veil中有很多programs，这些都是一个个的程序，不一定是python，有可能时postgresql， redis等等，这些进程都是用supervisor来管理的，所以veil up实际是让supervisor启动配置文件中的programs。
 
