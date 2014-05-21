@@ -1,6 +1,6 @@
 ## veil of Veil
 
-* [veil of Veil (0)](https://github.com/honovation/veil/wiki/veil-of-Veil-(0))
+* [veil of Veil (0)](wiki/veil-of-Veil-%E4%BB%8E%E5%87%A0%E4%B8%AA%E5%B8%B8%E7%94%A8%E5%91%BD%E4%BB%A4%E8%AF%B4%E8%B5%B7%EF%BC%880%EF%BC%89)
 
 ## 基础概念
 
